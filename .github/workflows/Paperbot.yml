@@ -1,0 +1,29 @@
+name: Paper-Bot
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # alle 30 Minuten
+  workflow_dispatch:          # zusätzlich manuell startbar
+
+permissions:
+  contents: write
+
+concurrency: paperbot
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python paper_bot.py
+      - name: Stand speichern
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add state.json trades.csv || true
+          git commit -m "Paper-Bot $(date -u +%H:%M)" || echo "nichts neu"
+          git push
