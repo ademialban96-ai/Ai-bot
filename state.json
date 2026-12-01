@@ -1,24 +1,42 @@
 {
- "cash": 40.5,
+ "cash": 31.427441355208014,
  "offen": {
-  "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": {
-   "name": "BATTLE",
-   "einstieg": 5.5120799999999996e-05,
-   "letzter": 5.404e-05,
-   "menge": 90256.30977779713,
-   "einsatz": 5.0,
-   "seit": 1796145860
-  },
   "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": {
    "name": "DIGS",
    "einstieg": 0.000402594,
-   "letzter": 0.0003947,
+   "letzter": 0.0003758,
    "menge": 11121.626253744467,
    "einsatz": 4.5,
    "seit": 1796145860
+  },
+  "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": {
+   "name": "PURRPS",
+   "einstieg": 0.000169524,
+   "letzter": 0.0001662,
+   "menge": 25303.07984152769,
+   "einsatz": 4.3110344794524025,
+   "seit": 1796152397
+  },
+  "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump": {
+   "name": "AST",
+   "einstieg": 0.00011454600000000001,
+   "letzter": 0.0001123,
+   "menge": 33702.89120833225,
+   "einsatz": 3.8799310315071622,
+   "seit": 1796152397
+  },
+  "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump": {
+   "name": "duh",
+   "einstieg": 7.0992e-05,
+   "letzter": 6.96e-05,
+   "menge": 48941.82779347903,
+   "einsatz": 3.491937928356446,
+   "seit": 1796152397
   }
  },
  "wins": 0,
- "losses": 0,
- "gesperrt": {}
+ "losses": 1,
+ "gesperrt": {
+  "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397
+ }
 }
