@@ -1,42 +1,44 @@
 {
- "cash": 31.427441355208014,
+ "cash": 27.29894818652013,
  "offen": {
   "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": {
    "name": "DIGS",
    "einstieg": 0.000402594,
-   "letzter": 0.0003758,
+   "letzter": 0.0003724,
    "menge": 11121.626253744467,
    "einsatz": 4.5,
    "seit": 1796145860
   },
-  "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": {
-   "name": "PURRPS",
-   "einstieg": 0.000169524,
-   "letzter": 0.0001662,
-   "menge": 25303.07984152769,
-   "einsatz": 4.3110344794524025,
-   "seit": 1796152397
-  },
   "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump": {
    "name": "AST",
    "einstieg": 0.00011454600000000001,
-   "letzter": 0.0001123,
+   "letzter": 0.00018,
    "menge": 33702.89120833225,
    "einsatz": 3.8799310315071622,
    "seit": 1796152397
   },
-  "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump": {
-   "name": "duh",
-   "einstieg": 7.0992e-05,
-   "letzter": 6.96e-05,
-   "menge": 48941.82779347903,
-   "einsatz": 3.491937928356446,
-   "seit": 1796152397
+  "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
+   "name": "AI",
+   "einstieg": 6.21588e-05,
+   "letzter": 6.094e-05,
+   "menge": 53948.74602260767,
+   "einsatz": 3.3702405168543375,
+   "seit": 1796160293
+  },
+  "B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump": {
+   "name": "GROKTIMUS",
+   "einstieg": 5.09388e-05,
+   "letzter": 4.994e-05,
+   "menge": 59248.55675522508,
+   "einsatz": 3.0332164651689038,
+   "seit": 1796160293
   }
  },
  "wins": 0,
- "losses": 1,
+ "losses": 3,
  "gesperrt": {
-  "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397
+  "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397,
+  "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": 1796160293,
+  "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump": 1796160293
  }
 }
