@@ -1,35 +1,42 @@
 {
- "cash": 39.36021547089356,
+ "cash": 34.39946839527439,
  "offen": {
-  "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp": {
-   "name": "VAMP",
-   "einstieg": 3.3955800000000004e-05,
-   "letzter": 3.463e-05,
-   "menge": 152151.03459807413,
-   "einsatz": 5.192371960407322,
-   "seit": 1796216021
-  },
-  "huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ": {
-   "name": "BUTTHOLE",
-   "einstieg": 3.84336e-05,
-   "letzter": 6.853e-05,
-   "menge": 120981.87759004509,
-   "einsatz": 4.67313476436659,
-   "seit": 1796216021
-  },
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": {
    "name": "ishoespeed",
    "einstieg": 0.000118218,
-   "letzter": 0.0001159,
+   "letzter": 0.0001313,
    "menge": 36809.03490306899,
    "einsatz": 4.373357274543729,
    "seit": 1796232250
+  },
+  "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump": {
+   "name": "PRESS",
+   "einstieg": 0.00016932,
+   "letzter": 0.000166,
+   "menge": 27729.307493265256,
+   "einsatz": 4.718719944482084,
+   "seit": 1796239213
+  },
+  "D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump": {
+   "name": "Mmmmm",
+   "einstieg": 9.348300000000001e-05,
+   "letzter": 9.165e-05,
+   "menge": 45201.94805776136,
+   "einsatz": 4.246847950033875,
+   "seit": 1796239213
+  },
+  "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": {
+   "name": "2027",
+   "einstieg": 6.662640000000001e-05,
+   "letzter": 6.532e-05,
+   "menge": 57080.26156681638,
+   "einsatz": 3.8221631550304878,
+   "seit": 1796239213
   }
  },
- "wins": 5,
- "losses": 15,
+ "wins": 6,
+ "losses": 16,
  "gesperrt": {
-  "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397,
   "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": 1796160293,
   "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump": 1796160293,
   "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump": 1796166348,
@@ -48,6 +55,8 @@
   "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796208781,
   "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump": 1796208781,
   "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": 1796224058,
-  "5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump": 1796232250
+  "5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump": 1796232250,
+  "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp": 1796239213,
+  "huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ": 1796239213
  }
 }
