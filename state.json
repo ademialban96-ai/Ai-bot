@@ -1,41 +1,33 @@
 {
- "cash": 27.30484153759285,
+ "cash": 50.44937365020303,
  "offen": {
-  "Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump": {
-   "name": "CAN",
-   "einstieg": 6.40254e-05,
-   "letzter": 6.277e-05,
-   "menge": 64675.59056723016,
-   "einsatz": 4.1616890013096866,
-   "seit": 1796190985
+  "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": {
+   "name": "BILL",
+   "einstieg": 6.4668e-05,
+   "letzter": 6.34e-05,
+   "menge": 106478.49435956651,
+   "einsatz": 6.920353038436629,
+   "seit": 1796198607
   },
-  "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump": {
-   "name": "Appix0",
-   "einstieg": 7.80912e-05,
-   "letzter": 7.656e-05,
-   "menge": 47723.5911430843,
-   "einsatz": 3.745520101178718,
-   "seit": 1796190985
+  "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump": {
+   "name": "RIP.BUFFETT",
+   "einstieg": 0.00034017,
+   "letzter": 0.0003335,
+   "menge": 18217.87972460829,
+   "einsatz": 6.228317734592967,
+   "seit": 1796198607
   },
-  "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": {
-   "name": "BIBBLOOP",
-   "einstieg": 5.7446400000000006e-05,
-   "letzter": 5.632e-05,
-   "menge": 58386.831039117176,
-   "einsatz": 3.3709680910608455,
-   "seit": 1796190985
-  },
-  "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": {
-   "name": "BUFFET",
-   "einstieg": 0.000292128,
-   "letzter": 0.0002864,
-   "menge": 10333.490543682863,
-   "einsatz": 3.0338712819547613,
-   "seit": 1796190985
+  "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": {
+   "name": "OFFCUT",
+   "einstieg": 7.25322e-05,
+   "letzter": 7.111e-05,
+   "menge": 76896.30993307802,
+   "einsatz": 5.60548596113367,
+   "seit": 1796198607
   }
  },
- "wins": 2,
- "losses": 10,
+ "wins": 4,
+ "losses": 12,
  "gesperrt": {
   "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397,
   "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": 1796160293,
@@ -48,6 +40,10 @@
   "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796183069,
   "E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump": 1796183069,
   "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh": 1796190985,
-  "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk": 1796190985
+  "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk": 1796190985,
+  "Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump": 1796198607,
+  "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump": 1796198607,
+  "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796198607,
+  "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": 1796198607
  }
 }
