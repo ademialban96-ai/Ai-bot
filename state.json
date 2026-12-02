@@ -1,13 +1,29 @@
 {
- "cash": 51.92371960407322,
+ "cash": 42.05821287929931,
  "offen": {
   "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": {
    "name": "OFFCUT",
    "einstieg": 7.25322e-05,
-   "letzter": 7.39e-05,
+   "letzter": 8.233e-05,
    "menge": 76896.30993307802,
    "einsatz": 5.60548596113367,
    "seit": 1796198607
+  },
+  "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp": {
+   "name": "VAMP",
+   "einstieg": 3.3955800000000004e-05,
+   "letzter": 3.329e-05,
+   "menge": 152151.03459807413,
+   "einsatz": 5.192371960407322,
+   "seit": 1796216021
+  },
+  "huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ": {
+   "name": "BUTTHOLE",
+   "einstieg": 3.84336e-05,
+   "letzter": 3.768e-05,
+   "menge": 120981.87759004509,
+   "einsatz": 4.67313476436659,
+   "seit": 1796216021
   }
  },
  "wins": 4,
