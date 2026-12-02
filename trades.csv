@@ -40,3 +40,5 @@ zeit,aktion,coin,adresse,kurs,betrag_usd,pnl_usd,grund
 2026-12-02 12:53 UTC,KAUF,BUTTHOLE,huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ,3.768e-05,4.67,,MCap 37685
 2026-12-02 15:07 UTC,VERKAUF,OFFCUT,Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump,8.715e-05,6.53,0.93,Zeit-Stop
 2026-12-02 15:07 UTC,KAUF,Blueberry,5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump,6.358e-05,4.86,,MCap 63586
+2026-12-02 17:24 UTC,VERKAUF,Blueberry,5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump,0.0,0.0,-4.86,Rug/keine Liquidität
+2026-12-02 17:24 UTC,KAUF,ishoespeed,BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad,0.0001159,4.37,,MCap 115962
