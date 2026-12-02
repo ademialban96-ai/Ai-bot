@@ -1,25 +1,41 @@
 {
- "cash": 38.16671488751854,
+ "cash": 27.30484153759285,
  "offen": {
-  "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh": {
-   "name": "2027",
-   "einstieg": 3.78828e-05,
-   "letzter": 3.096e-05,
-   "menge": 78134.5031232168,
-   "einsatz": 2.974827894388138,
-   "seit": 1796166348
+  "Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump": {
+   "name": "CAN",
+   "einstieg": 6.40254e-05,
+   "letzter": 6.277e-05,
+   "menge": 64675.59056723016,
+   "einsatz": 4.1616890013096866,
+   "seit": 1796190985
   },
-  "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk": {
-   "name": "Inu",
-   "einstieg": 5.0010600000000005e-05,
-   "letzter": 4.903e-05,
-   "menge": 84372.9602948196,
-   "einsatz": 4.2407460986131715,
-   "seit": 1796183069
+  "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump": {
+   "name": "Appix0",
+   "einstieg": 7.80912e-05,
+   "letzter": 7.656e-05,
+   "menge": 47723.5911430843,
+   "einsatz": 3.745520101178718,
+   "seit": 1796190985
+  },
+  "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": {
+   "name": "BIBBLOOP",
+   "einstieg": 5.7446400000000006e-05,
+   "letzter": 5.632e-05,
+   "menge": 58386.831039117176,
+   "einsatz": 3.3709680910608455,
+   "seit": 1796190985
+  },
+  "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": {
+   "name": "BUFFET",
+   "einstieg": 0.000292128,
+   "letzter": 0.0002864,
+   "menge": 10333.490543682863,
+   "einsatz": 3.0338712819547613,
+   "seit": 1796190985
   }
  },
  "wins": 2,
- "losses": 8,
+ "losses": 10,
  "gesperrt": {
   "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397,
   "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": 1796160293,
@@ -30,6 +46,8 @@
   "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump": 1796173463,
   "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": 1796183069,
   "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796183069,
-  "E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump": 1796183069
+  "E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump": 1796183069,
+  "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh": 1796190985,
+  "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk": 1796190985
  }
 }
