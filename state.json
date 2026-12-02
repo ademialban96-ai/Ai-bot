@@ -1,33 +1,17 @@
 {
- "cash": 50.44937365020303,
+ "cash": 51.92371960407322,
  "offen": {
-  "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": {
-   "name": "BILL",
-   "einstieg": 6.4668e-05,
-   "letzter": 6.34e-05,
-   "menge": 106478.49435956651,
-   "einsatz": 6.920353038436629,
-   "seit": 1796198607
-  },
-  "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump": {
-   "name": "RIP.BUFFETT",
-   "einstieg": 0.00034017,
-   "letzter": 0.0003335,
-   "menge": 18217.87972460829,
-   "einsatz": 6.228317734592967,
-   "seit": 1796198607
-  },
   "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": {
    "name": "OFFCUT",
    "einstieg": 7.25322e-05,
-   "letzter": 7.111e-05,
+   "letzter": 7.39e-05,
    "menge": 76896.30993307802,
    "einsatz": 5.60548596113367,
    "seit": 1796198607
   }
  },
  "wins": 4,
- "losses": 12,
+ "losses": 14,
  "gesperrt": {
   "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397,
   "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": 1796160293,
@@ -44,6 +28,8 @@
   "Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump": 1796198607,
   "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump": 1796198607,
   "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796198607,
-  "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": 1796198607
+  "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": 1796198607,
+  "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796208781,
+  "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump": 1796208781
  }
 }
