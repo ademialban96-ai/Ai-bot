@@ -1,18 +1,10 @@
 {
- "cash": 24.09610594454392,
+ "cash": 22.361293033666172,
  "offen": {
-  "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": {
-   "name": "DIGS",
-   "einstieg": 0.000402594,
-   "letzter": 0.0003373,
-   "menge": 11121.626253744467,
-   "einsatz": 4.5,
-   "seit": 1796145860
-  },
   "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
    "name": "AI",
    "einstieg": 6.21588e-05,
-   "letzter": 7.969e-05,
+   "letzter": 5.631e-05,
    "menge": 53948.74602260767,
    "einsatz": 3.3702405168543375,
    "seit": 1796160293
@@ -20,27 +12,37 @@
   "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh": {
    "name": "2027",
    "einstieg": 3.78828e-05,
-   "letzter": 3.714e-05,
+   "letzter": 3.055e-05,
    "menge": 78134.5031232168,
    "einsatz": 2.974827894388138,
    "seit": 1796166348
   },
-  "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump": {
-   "name": "HOE",
-   "einstieg": 0.000239598,
-   "letzter": 0.0002349,
-   "menge": 11118.449984660048,
-   "einsatz": 2.6773451049493247,
-   "seit": 1796166348
+  "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": {
+   "name": "Warren",
+   "einstieg": 0.020655,
+   "letzter": 0.02025,
+   "menge": 132.98717955176514,
+   "einsatz": 2.760653460946441,
+   "seit": 1796173463
+  },
+  "E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump": {
+   "name": "Forever",
+   "einstieg": 7.58778e-05,
+   "letzter": 7.439e-05,
+   "menge": 32580.87575387713,
+   "einsatz": 2.484588114851797,
+   "seit": 1796173463
   }
  },
  "wins": 0,
- "losses": 5,
+ "losses": 7,
  "gesperrt": {
   "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397,
   "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": 1796160293,
   "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump": 1796160293,
   "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump": 1796166348,
-  "B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump": 1796166348
+  "B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump": 1796166348,
+  "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796173463,
+  "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump": 1796173463
  }
 }
