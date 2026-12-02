@@ -1,18 +1,10 @@
 {
- "cash": 42.05821287929931,
+ "cash": 43.733572745437286,
  "offen": {
-  "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": {
-   "name": "OFFCUT",
-   "einstieg": 7.25322e-05,
-   "letzter": 8.233e-05,
-   "menge": 76896.30993307802,
-   "einsatz": 5.60548596113367,
-   "seit": 1796198607
-  },
   "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp": {
    "name": "VAMP",
    "einstieg": 3.3955800000000004e-05,
-   "letzter": 3.329e-05,
+   "letzter": 3.756e-05,
    "menge": 152151.03459807413,
    "einsatz": 5.192371960407322,
    "seit": 1796216021
@@ -20,13 +12,21 @@
   "huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ": {
    "name": "BUTTHOLE",
    "einstieg": 3.84336e-05,
-   "letzter": 3.768e-05,
+   "letzter": 5.494e-05,
    "menge": 120981.87759004509,
    "einsatz": 4.67313476436659,
    "seit": 1796216021
+  },
+  "5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump": {
+   "name": "Blueberry",
+   "einstieg": 6.48516e-05,
+   "letzter": 6.358e-05,
+   "menge": 74554.6668285921,
+   "einsatz": 4.859285860604143,
+   "seit": 1796224058
   }
  },
- "wins": 4,
+ "wins": 5,
  "losses": 14,
  "gesperrt": {
   "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": 1796152397,
@@ -46,6 +46,7 @@
   "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796198607,
   "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": 1796198607,
   "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796208781,
-  "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump": 1796208781
+  "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump": 1796208781,
+  "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": 1796224058
  }
 }
