@@ -1,44 +1,34 @@
 {
- "cash": 29.97947421093312,
+ "cash": 30.265184759144912,
  "offen": {
-  "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": {
-   "name": "ishoespeed",
-   "einstieg": 0.000118218,
-   "letzter": 0.0001293,
-   "menge": 36809.03490306899,
-   "einsatz": 4.373357274543729,
-   "seit": 1796232250
+  "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": {
+   "name": "Omni",
+   "einstieg": 0.00021165,
+   "letzter": 0.0002075,
+   "menge": 19517.33916079014,
+   "einsatz": 4.15160284761933,
+   "seit": 1796260899
   },
-  "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": {
-   "name": "2027",
-   "einstieg": 6.662640000000001e-05,
-   "letzter": 5.695e-05,
-   "menge": 57080.26156681638,
-   "einsatz": 3.8221631550304878,
-   "seit": 1796239213
+  "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump": {
+   "name": "POOCH",
+   "einstieg": 9.123900000000001e-05,
+   "letzter": 8.945e-05,
+   "menge": 40747.49120489165,
+   "einsatz": 3.736442562857397,
+   "seit": 1796260899
   },
-  "sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT": {
-   "name": "AGI",
-   "einstieg": 5.6191800000000006e-05,
-   "letzter": 5.509e-05,
-   "menge": 65537.38814902533,
-   "einsatz": 3.7011696556707556,
-   "seit": 1796253301
-  },
-  "CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit": {
-   "name": "Sola-tan",
-   "einstieg": 4.66242e-05,
-   "letzter": 4.571e-05,
-   "menge": 71087.49161708217,
-   "einsatz": 3.3310526901036805,
-   "seit": 1796253301
+  "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump": {
+   "name": "GROKIA",
+   "einstieg": 7.40622e-05,
+   "letzter": 7.261e-05,
+   "menge": 45178.03029127948,
+   "einsatz": 3.362798306571657,
+   "seit": 1796260899
   }
  },
- "wins": 7,
- "losses": 19,
+ "wins": 8,
+ "losses": 22,
  "gesperrt": {
-  "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796173463,
-  "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump": 1796173463,
   "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": 1796183069,
   "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796183069,
   "E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump": 1796183069,
@@ -57,6 +47,10 @@
   "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump": 1796246679,
   "D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump": 1796246679,
   "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": 1796253301,
-  "5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w": 1796253301
+  "5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w": 1796253301,
+  "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": 1796260899,
+  "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1796260899,
+  "sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT": 1796260899,
+  "CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit": 1796260899
  }
 }
