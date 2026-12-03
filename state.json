@@ -1,10 +1,10 @@
 {
- "cash": 9.420040173695275,
+ "cash": 5.775888988762253,
  "offen": {
   "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": {
    "name": "QI",
    "einstieg": 6.46578e-05,
-   "letzter": 7.057e-05,
+   "letzter": 5.581e-05,
    "menge": 30777.415872485606,
    "einsatz": 2.0,
    "seit": 1796309397
@@ -12,32 +12,31 @@
   "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump": {
    "name": "FUNNY",
    "einstieg": 0.00034629,
-   "letzter": 0.000343,
+   "letzter": 0.0003399,
    "menge": 5746.6285483265465,
    "einsatz": 2.0,
    "seit": 1796309397
   },
-  "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD": {
-   "name": "ZCAT",
-   "einstieg": 4.15956e-05,
-   "letzter": 4.078e-05,
-   "menge": 47841.598630624394,
+  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": {
+   "name": "SQI",
+   "einstieg": 8.7465e-05,
+   "letzter": 8.575e-05,
+   "menge": 22751.957926027553,
    "einsatz": 2.0,
-   "seit": 1796316714
+   "seit": 1796323621
   },
-  "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump": {
-   "name": "LMEOW",
-   "einstieg": 0.000196554,
-   "letzter": 0.0001927,
-   "menge": 10124.444173102558,
+  "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump": {
+   "name": "QFUD",
+   "einstieg": 0.00011903400000000001,
+   "letzter": 0.0001167,
+   "menge": 16717.912529193338,
    "einsatz": 2.0,
-   "seit": 1796316714
+   "seit": 1796323621
   }
  },
  "wins": 8,
- "losses": 35,
+ "losses": 37,
  "gesperrt": {
-  "5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump": 1796232250,
   "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp": 1796239213,
   "huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ": 1796239213,
   "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump": 1796246679,
@@ -60,6 +59,8 @@
   "EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump": 1796309397,
   "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump": 1796309397,
   "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3": 1796316714,
-  "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK": 1796316714
+  "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK": 1796316714,
+  "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD": 1796323621,
+  "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump": 1796323621
  }
 }
