@@ -1,10 +1,10 @@
 {
- "cash": 20.64389911800133,
+ "cash": 16.579509206201195,
  "offen": {
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": {
    "name": "PQC",
    "einstieg": 0.000218178,
-   "letzter": 0.000385,
+   "letzter": 0.0002239,
    "menge": 13250.77349014115,
    "einsatz": 2.905555033700518,
    "seit": 1796280832
@@ -12,17 +12,31 @@
   "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": {
    "name": "q/acc",
    "einstieg": 0.00031946400000000004,
-   "letzter": 0.0003132,
+   "letzter": 0.0002817,
    "menge": 7144.146870456389,
    "einsatz": 2.2937665686668143,
    "seit": 1796290212
+  },
+  "EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump": {
+   "name": "MUSKCLAW",
+   "einstieg": 8.79444e-05,
+   "letzter": 8.622e-05,
+   "menge": 23356.438411554715,
+   "einsatz": 2.064389911800133,
+   "seit": 1796299568
+  },
+  "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump": {
+   "name": "QAL",
+   "einstieg": 5.76402e-05,
+   "letzter": 5.651e-05,
+   "menge": 34524.515876072604,
+   "einsatz": 2.0,
+   "seit": 1796299568
   }
  },
  "wins": 8,
  "losses": 29,
  "gesperrt": {
-  "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796208781,
-  "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump": 1796208781,
   "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": 1796224058,
   "5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump": 1796232250,
   "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp": 1796239213,
