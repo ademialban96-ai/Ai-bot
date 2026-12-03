@@ -1,44 +1,9 @@
 {
- "cash": 5.474468228329684,
- "offen": {
-  "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump": {
-   "name": "PQC",
-   "einstieg": 9.5217e-05,
-   "letzter": 9.335e-05,
-   "menge": 20899.629267882836,
-   "einsatz": 2.0,
-   "seit": 1796331296
-  },
-  "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump": {
-   "name": "QUANTITTY",
-   "einstieg": 0.00014147400000000002,
-   "letzter": 0.0001387,
-   "menge": 14066.188840352288,
-   "einsatz": 2.0,
-   "seit": 1796331296
-  },
-  "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump": {
-   "name": "2FA",
-   "einstieg": 6.514739999999999e-05,
-   "letzter": 6.387e-05,
-   "menge": 30546.11542440681,
-   "einsatz": 2.0,
-   "seit": 1796331296
-  },
-  "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump": {
-   "name": "JH-Hearing",
-   "einstieg": 6.2016e-05,
-   "letzter": 6.08e-05,
-   "menge": 32088.493292053667,
-   "einsatz": 2.0,
-   "seit": 1796331296
-  }
- },
+ "cash": 6.358204522180245,
+ "offen": {},
  "wins": 9,
- "losses": 40,
+ "losses": 44,
  "gesperrt": {
-  "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump": 1796246679,
-  "D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump": 1796246679,
   "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": 1796253301,
   "5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w": 1796253301,
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": 1796260899,
@@ -63,6 +28,10 @@
   "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": 1796331296,
   "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump": 1796331296,
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": 1796331296,
-  "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump": 1796331296
+  "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump": 1796331296,
+  "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump": 1796337004,
+  "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump": 1796337004,
+  "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump": 1796337004,
+  "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump": 1796337004
  }
 }
