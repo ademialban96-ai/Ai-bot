@@ -1,44 +1,42 @@
 {
- "cash": 5.775888988762253,
+ "cash": 5.474468228329684,
  "offen": {
-  "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": {
-   "name": "QI",
-   "einstieg": 6.46578e-05,
-   "letzter": 5.581e-05,
-   "menge": 30777.415872485606,
+  "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump": {
+   "name": "PQC",
+   "einstieg": 9.5217e-05,
+   "letzter": 9.335e-05,
+   "menge": 20899.629267882836,
    "einsatz": 2.0,
-   "seit": 1796309397
+   "seit": 1796331296
   },
-  "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump": {
-   "name": "FUNNY",
-   "einstieg": 0.00034629,
-   "letzter": 0.0003399,
-   "menge": 5746.6285483265465,
+  "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump": {
+   "name": "QUANTITTY",
+   "einstieg": 0.00014147400000000002,
+   "letzter": 0.0001387,
+   "menge": 14066.188840352288,
    "einsatz": 2.0,
-   "seit": 1796309397
+   "seit": 1796331296
   },
-  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": {
-   "name": "SQI",
-   "einstieg": 8.7465e-05,
-   "letzter": 8.575e-05,
-   "menge": 22751.957926027553,
+  "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump": {
+   "name": "2FA",
+   "einstieg": 6.514739999999999e-05,
+   "letzter": 6.387e-05,
+   "menge": 30546.11542440681,
    "einsatz": 2.0,
-   "seit": 1796323621
+   "seit": 1796331296
   },
-  "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump": {
-   "name": "QFUD",
-   "einstieg": 0.00011903400000000001,
-   "letzter": 0.0001167,
-   "menge": 16717.912529193338,
+  "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump": {
+   "name": "JH-Hearing",
+   "einstieg": 6.2016e-05,
+   "letzter": 6.08e-05,
+   "menge": 32088.493292053667,
    "einsatz": 2.0,
-   "seit": 1796323621
+   "seit": 1796331296
   }
  },
- "wins": 8,
- "losses": 37,
+ "wins": 9,
+ "losses": 40,
  "gesperrt": {
-  "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp": 1796239213,
-  "huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ": 1796239213,
   "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump": 1796246679,
   "D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump": 1796246679,
   "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": 1796253301,
@@ -61,6 +59,10 @@
   "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3": 1796316714,
   "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK": 1796316714,
   "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD": 1796323621,
-  "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump": 1796323621
+  "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump": 1796323621,
+  "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": 1796331296,
+  "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump": 1796331296,
+  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": 1796331296,
+  "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump": 1796331296
  }
 }
