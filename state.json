@@ -1,46 +1,26 @@
 {
- "cash": 21.181496195676775,
+ "cash": 20.64389911800133,
  "offen": {
-  "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump": {
-   "name": "GROKIA",
-   "einstieg": 7.40622e-05,
-   "letzter": 5.389e-05,
-   "menge": 45178.03029127948,
-   "einsatz": 3.362798306571657,
-   "seit": 1796260899
-  },
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": {
    "name": "PQC",
    "einstieg": 0.000218178,
-   "letzter": 0.0002139,
+   "letzter": 0.000385,
    "menge": 13250.77349014115,
    "einsatz": 2.905555033700518,
    "seit": 1796280832
   },
-  "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm": {
-   "name": "SFC",
-   "einstieg": 0.004802160000000001,
-   "letzter": 0.004708,
-   "menge": 541.8237902691317,
-   "einsatz": 2.6149995303304663,
-   "seit": 1796280832
-  },
-  "HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump": {
-   "name": "QLM",
-   "einstieg": 9.75834e-05,
-   "letzter": 9.567e-05,
-   "menge": 23997.238048796542,
-   "einsatz": 2.3534995772974194,
-   "seit": 1796280832
+  "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": {
+   "name": "q/acc",
+   "einstieg": 0.00031946400000000004,
+   "letzter": 0.0003132,
+   "menge": 7144.146870456389,
+   "einsatz": 2.2937665686668143,
+   "seit": 1796290212
   }
  },
  "wins": 8,
- "losses": 26,
+ "losses": 29,
  "gesperrt": {
-  "Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump": 1796198607,
-  "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump": 1796198607,
-  "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796198607,
-  "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": 1796198607,
   "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796208781,
   "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump": 1796208781,
   "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": 1796224058,
@@ -58,6 +38,9 @@
   "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": 1796270408,
   "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump": 1796280832,
   "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump": 1796280832,
-  "H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump": 1796280832
+  "H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump": 1796280832,
+  "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump": 1796290212,
+  "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm": 1796290212,
+  "HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump": 1796290212
  }
 }
