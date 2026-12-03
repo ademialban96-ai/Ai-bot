@@ -1,18 +1,10 @@
 {
- "cash": 30.265184759144912,
+ "cash": 26.28140443837589,
  "offen": {
-  "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": {
-   "name": "Omni",
-   "einstieg": 0.00021165,
-   "letzter": 0.0002075,
-   "menge": 19517.33916079014,
-   "einsatz": 4.15160284761933,
-   "seit": 1796260899
-  },
   "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump": {
    "name": "POOCH",
    "einstieg": 9.123900000000001e-05,
-   "letzter": 8.945e-05,
+   "letzter": 0.0001323,
    "menge": 40747.49120489165,
    "einsatz": 3.736442562857397,
    "seit": 1796260899
@@ -20,18 +12,31 @@
   "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump": {
    "name": "GROKIA",
    "einstieg": 7.40622e-05,
-   "letzter": 7.261e-05,
+   "letzter": 6.735e-05,
    "menge": 45178.03029127948,
    "einsatz": 3.362798306571657,
    "seit": 1796260899
+  },
+  "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump": {
+   "name": "VAULT",
+   "einstieg": 0.000128622,
+   "letzter": 0.0001261,
+   "menge": 25099.86427468681,
+   "einsatz": 3.2446178318982586,
+   "seit": 1796270408
+  },
+  "H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump": {
+   "name": "AUDIOTWIN",
+   "einstieg": 6.69426e-05,
+   "letzter": 6.563e-05,
+   "menge": 43403.681190525764,
+   "einsatz": 2.9201560487084324,
+   "seit": 1796270408
   }
  },
  "wins": 8,
- "losses": 22,
+ "losses": 23,
  "gesperrt": {
-  "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": 1796183069,
-  "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796183069,
-  "E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump": 1796183069,
   "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh": 1796190985,
   "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk": 1796190985,
   "Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump": 1796198607,
@@ -51,6 +56,7 @@
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": 1796260899,
   "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1796260899,
   "sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT": 1796260899,
-  "CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit": 1796260899
+  "CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit": 1796260899,
+  "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": 1796270408
  }
 }
