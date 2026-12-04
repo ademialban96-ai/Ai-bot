@@ -1,17 +1,8 @@
 {
  "cash": 0.1519575117686518,
- "offen": {
-  "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump": {
-   "name": "ELON",
-   "einstieg": 0.00011464799999999999,
-   "letzter": 0.0001124,
-   "menge": 17357.476798548603,
-   "einsatz": 2.0,
-   "seit": 1796367331
-  }
- },
+ "offen": {},
  "wins": 9,
- "losses": 47,
+ "losses": 48,
  "gesperrt": {
   "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump": 1796290212,
   "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm": 1796290212,
@@ -34,6 +25,7 @@
   "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump": 1796337004,
   "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK": 1796352520,
   "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump": 1796352520,
-  "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796362630
+  "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796362630,
+  "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump": 1796372674
  }
 }
