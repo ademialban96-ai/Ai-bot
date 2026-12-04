@@ -1,30 +1,18 @@
 {
- "cash": 2.3582045221802446,
+ "cash": 1.6090759769258804,
  "offen": {
-  "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK": {
-   "name": "SC",
-   "einstieg": 4.75932e-05,
-   "letzter": 4.666e-05,
-   "menge": 41812.69593135154,
+  "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": {
+   "name": "Jordglob",
+   "einstieg": 0.000377094,
+   "letzter": 0.0003697,
+   "menge": 5277.198788630951,
    "einsatz": 2.0,
-   "seit": 1796343421
-  },
-  "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump": {
-   "name": "BUFFVAULT",
-   "einstieg": 0.000115974,
-   "letzter": 0.0001137,
-   "menge": 17159.018400676014,
-   "einsatz": 2.0,
-   "seit": 1796343421
+   "seit": 1796352520
   }
  },
  "wins": 9,
- "losses": 44,
+ "losses": 46,
  "gesperrt": {
-  "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": 1796260899,
-  "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1796260899,
-  "sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT": 1796260899,
-  "CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit": 1796260899,
   "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": 1796270408,
   "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump": 1796280832,
   "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump": 1796280832,
@@ -47,6 +35,8 @@
   "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump": 1796337004,
   "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump": 1796337004,
   "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump": 1796337004,
-  "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump": 1796337004
+  "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump": 1796337004,
+  "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK": 1796352520,
+  "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump": 1796352520
  }
 }
