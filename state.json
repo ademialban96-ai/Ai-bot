@@ -1,11 +1,26 @@
 {
- "cash": 6.358204522180245,
- "offen": {},
+ "cash": 2.3582045221802446,
+ "offen": {
+  "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK": {
+   "name": "SC",
+   "einstieg": 4.75932e-05,
+   "letzter": 4.666e-05,
+   "menge": 41812.69593135154,
+   "einsatz": 2.0,
+   "seit": 1796343421
+  },
+  "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump": {
+   "name": "BUFFVAULT",
+   "einstieg": 0.000115974,
+   "letzter": 0.0001137,
+   "menge": 17159.018400676014,
+   "einsatz": 2.0,
+   "seit": 1796343421
+  }
+ },
  "wins": 9,
  "losses": 44,
  "gesperrt": {
-  "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": 1796253301,
-  "5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w": 1796253301,
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": 1796260899,
   "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1796260899,
   "sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT": 1796260899,
